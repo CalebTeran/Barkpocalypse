@@ -1,0 +1,13 @@
+# Checklist de release
+- [ ] Alcance aprobado.
+- [ ] Requisitos trazados.
+- [ ] Pruebas unitarias e integración ejecutadas.
+- [ ] Pruebas manuales completadas.
+- [ ] Android probado en dispositivo físico.
+- [ ] Web probado en navegadores objetivo.
+- [ ] Guardado y recuperación probados.
+- [ ] Defectos bloqueantes resueltos.
+- [ ] Licencias de recursos revisadas.
+- [ ] Notas de versión preparadas.
+- [ ] Build identificada y archivada.
+- [ ] Publicación aprobada por responsable del producto.
